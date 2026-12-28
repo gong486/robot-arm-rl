@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+runs/
+*.pt
+*.pth
+*.cleanrl_model
+*.log
+*.stl
+*.STL
+models/dofbot*/
+*.mp4
+.env
+.DS_Store
